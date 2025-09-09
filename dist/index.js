@@ -1,0 +1,2 @@
+import './instagram-mcp.js';
+
